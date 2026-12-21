@@ -2,3 +2,5 @@
 .env
 /uploads/resumes/*
 !/uploads/resumes/.gitkeep
+/vendor/
+/config/jwt_secret.php       
